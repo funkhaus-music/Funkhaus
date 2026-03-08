@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Launch Screen Configuration -->
+	<key>UILaunchScreen</key>
+	<dict>
+		<!-- Background Color: Brand.background #F0EEE9 -->
+		<key>UIColorName</key>
+		<string>LaunchScreenBackground</string>
+		<key>UIImageName</key>
+		<string></string>
+		<!-- Show navigation bar during launch -->
+		<key>UILaunchScreen</key>
+		<dict>
+			<key>UIImageName</key>
+			<string></string>
+		</dict>
+	</dict>
+	
+	<!-- Custom Fonts -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>AllRoundGothicW01-Demi.ttf</string>
+		<string>NType82-Regular.ttf</string>
+	</array>
+</dict>
+</plist>
